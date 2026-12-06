@@ -11,5 +11,6 @@
 /l10n/.gitkeep
 /psalm.xml
 /README.md
+/REUSE.toml
 /tests
 /vendor/bin
