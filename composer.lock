@@ -156,8 +156,7 @@
                 "issues": "https://github.com/nextcloud-deps/ocp/issues",
                 "source": "https://github.com/nextcloud-deps/ocp/tree/master"
             },
-            "time": "2026-12-05T05:04:36+00:00",
-            "published-time": "2026-12-05T05:04:42+00:00"
+            "time": "2026-12-05T05:04:36+00:00"
         },
         {
             "name": "php-cs-fixer/shim",
@@ -213,16 +212,16 @@
         },
         {
             "name": "psalm/phar",
-            "version": "7.10.0",
+            "version": "7.21.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/psalm/phar.git",
-                "reference": "fd6f78659419d280c9cc27691a496047d78ec5be"
+                "reference": "79136c6aae2c220c6851c68aefd06fb1e96f26ff"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/psalm/phar/zipball/fd6f78659419d280c9cc27691a496047d78ec5be",
-                "reference": "fd6f78659419d280c9cc27691a496047d78ec5be",
+                "url": "https://api.github.com/repos/psalm/phar/zipball/79136c6aae2c220c6851c68aefd06fb1e96f26ff",
+                "reference": "79136c6aae2c220c6851c68aefd06fb1e96f26ff",
                 "shasum": ""
             },
             "require": {
@@ -242,9 +241,9 @@
             "description": "Composer-based Psalm Phar",
             "support": {
                 "issues": "https://github.com/psalm/phar/issues",
-                "source": "https://github.com/psalm/phar/tree/7.10.0"
+                "source": "https://github.com/psalm/phar/tree/7.21.1"
             },
-            "time": "2026-11-18T00:49:00+00:00"
+            "time": "2026-11-26T00:48:50+00:00"
         },
         {
             "name": "psr/clock",
@@ -890,5 +889,5 @@
     "platform-overrides": {
         "php": "8.3.16"
     },
-    "plugin-api-version": "2.11.0"
+    "plugin-api-version": "2.9.0"
 }
