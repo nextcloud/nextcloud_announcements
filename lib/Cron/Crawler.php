@@ -67,6 +67,11 @@ final class Crawler extends TimedJob {
 			return;
 		}
 
+		if ($rss->channel === null) {
+			// Invalid body, retry next time
+			return;
+		}
+
 		$rssPubDate = (string)$rss->channel->pubDate;
 
 		$lastPubDate = $this->config->getAppValue($this->appName, 'pub_date', 'now');
