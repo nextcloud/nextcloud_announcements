@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<files psalm-version="6.14.3@d0b040a91f280f071c1abcb1b77ce3822058725a">
+<files psalm-version="7.21.1@9c65a301d0f131bc3c3b481551aad870b86dd967">
   <file src="lib/Cron/Crawler.php">
     <DeprecatedMethod>
       <code><![CDATA[getAppValue]]></code>
@@ -20,6 +20,9 @@
       <code><![CDATA[X509]]></code>
       <code><![CDATA[X509]]></code>
     </UndefinedClass>
+    <WeakHash>
+      <code><![CDATA[md5((string)$item->guid)]]></code>
+    </WeakHash>
   </file>
   <file src="lib/Notification/Notifier.php">
     <DeprecatedMethod>
