@@ -23,6 +23,10 @@
 		"psalm:update-baseline": "psalm.phar --threads=1 --update-baseline --set-baseline=tests/psalm-baseline.xml",
 		"test:unit": "echo 'Only testing installation of the app'"
 	},
+	"require": {
+		"ext-openssl": "*",
+		"ext-simplexml": "*"
+	},
 	"require-dev": {
 		"nextcloud/coding-standard": "^1.5.0",
 		"nextcloud/ocp": "dev-master",
