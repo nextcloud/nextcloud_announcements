@@ -22,11 +22,7 @@
 	<extraFiles>
 		<directory name="vendor" />
 	</extraFiles>
-	<issueHandlers>
-		<UndefinedClass>
-			<errorLevel type="suppress">
-				<referencedClass name="OC" />
-			</errorLevel>
-		</UndefinedClass>
-	</issueHandlers>
+	<stubs>
+		<file name="tests/stubs/stubs.php" />
+	</stubs>
 </psalm>
